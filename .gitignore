@@ -1,0 +1,9 @@
+# *menas all files
+# / at end menas folder
+
+*.env
+
+venv/
+
+*__pycache__/
+
