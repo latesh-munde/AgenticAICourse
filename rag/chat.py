@@ -47,5 +47,4 @@ response = client.chat.completions.create(
        ]
  )
 
-
 print(f"{response.choices[0].message}")
